@@ -31,14 +31,20 @@ Give Frame your screenshots and a caption. It draws the device around each one (
 
 ## Install
 
-Download `frame-macos-universal.tar.gz` from the [latest release](https://github.com/monsefknk/Frame/releases/latest), then:
+With [Homebrew](https://brew.sh):
+
+```bash
+brew install monsefknk/tap/frame
+```
+
+Or download `frame-macos-universal.tar.gz` from the [latest release](https://github.com/monsefknk/Frame/releases/latest), then:
 
 ```bash
 tar -xzf frame-macos-universal.tar.gz
 sudo mv frame /usr/local/bin/
 ```
 
-If macOS refuses to run it (it isn't notarized), clear the download flag with `xattr -d com.apple.quarantine /usr/local/bin/frame`. A Homebrew tap is on the roadmap; you can also [build from source](#build-from-source).
+If macOS refuses to run it (it isn't notarized), clear the download flag with `xattr -d com.apple.quarantine /usr/local/bin/frame`. You can also [build from source](#build-from-source).
 
 ## Usage
 
@@ -115,7 +121,6 @@ Needs macOS 13 or later and Xcode 16 or later.
 
 ## Roadmap
 
-- Homebrew tap
 - Per-screenshot backgrounds and colours in the captions file
 - Background images, and one panorama spread across several screenshots
 - A captions file per language, for localized sets
